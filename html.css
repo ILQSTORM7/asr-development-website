@@ -1,0 +1,63 @@
+:root {
+    --asr-navy: #0D1B2A;
+    --asr-gold: #BD945A;
+    --asr-silver: #E0E1DD;
+    --text-main: #2D3142;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Header & Nav */
+.navbar-asr {
+    background: var(--asr-navy);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.nav-link-custom {
+    color: #ffffff !important;
+    font-weight: 500;
+    padding: 0.5rem 1.2rem !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link-custom:hover {
+    color: var(--asr-gold) !important;
+}
+
+/* Hero Section Customization */
+.hero-wrapper {
+    position: relative;
+    padding: 160px 0 100px;
+    background: linear-gradient(45deg, rgba(13,27,42,0.95) 0%, rgba(13,27,42,0.8) 100%), 
+                url('../img/hero-bg.jpg'); /* Real layihədə şəkil yolu */
+    background-size: cover;
+    color: #fff;
+}
+
+/* Lead Magnet Box */
+.opt-in-container {
+    background: #fff;
+    border-radius: 4px;
+    padding: 35px;
+    margin-top: -60px; /* Overlap effekti professional görünür */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--asr-gold);
+}
+ 
+.btn-asr-gold {
+    background: var(--asr-gold);
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.btn-asr-gold:hover {
+    background: #a37f49;
+    color: #fff;
+}
